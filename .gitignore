@@ -42,9 +42,7 @@ Thumbs.db
 *.webm
 *.pdf
 public/imgs/*.mp4
-*.png
 *.jpg
-*.jpeg
 *.gif
 *.webp
 !public/imgs/hero.jpeg
