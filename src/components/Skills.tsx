@@ -17,6 +17,21 @@ const skillCategories = [
     ],
   },
   {
+    title: "Backend Development",
+    skills: [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "MySQL",
+      "RESTful APIs",
+      "Authentication (JWT/OAuth)",
+      "TypeScript (Backend)",
+      "API Documentation (Swagger)",
+      "CI/CD Pipelines",
+    ],
+  },
+  {
     title: "Design Systems",
     skills: [
       "Component Libraries",
